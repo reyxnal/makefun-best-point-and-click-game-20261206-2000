@@ -1,8 +1,8 @@
 # Night Market Apothecary
 
-![Competition](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)
-![Rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/reyxnal/makefun-best-point-and-click-game-20261206-2000/rank.svg)
-![Reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/reyxnal/makefun-best-point-and-click-game-20261206-2000/reward.svg)
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/reyxnal/makefun-best-point-and-click-game-20261206-2000/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/reyxnal/makefun-best-point-and-click-game-20261206-2000/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
 A point-and-click night at a painted market stall: listen to three customers, read the recipe book, gather Moonleaf, Ember Root and Rainwater in the book's order, pound each remedy in the mortar and serve it before dawn. Bram the ferryman returns for the last order — and remembers your first cure.
 
